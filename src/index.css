@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #fdfcf8;
+}
+
+/* Typography */
+h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1b5e20;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1b5e20;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.caption {
+  font-size: 14px;
+  color: #757575;
+}
+
+.kannada {
+  font-size: 13px;
+  color: #616161;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  border: 2px solid #e0e0e0;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #1b5e20;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Input */
+.input {
+  width: 100%;
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+/* ROLE CARD */
+.role-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.role-card:hover {
+  border-color: #1b5e20;
+  transform: scale(1.01);
+}
